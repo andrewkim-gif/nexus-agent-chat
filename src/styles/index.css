@@ -1,0 +1,47 @@
+/**
+ * Ara Chat Styles
+ */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ara-chat-primary: #3b82f6;
+  --ara-chat-secondary: #8b5cf6;
+  --ara-chat-bg: #ffffff;
+  --ara-chat-text: #1f2937;
+  --ara-chat-border: #e5e7eb;
+  --ara-chat-muted: #f3f4f6;
+  --ara-chat-muted-foreground: #6b7280;
+  --ara-chat-card: #ffffff;
+  --ara-chat-card-foreground: #1f2937;
+  --ara-chat-destructive: #ef4444;
+  --ara-chat-destructive-foreground: #ffffff;
+  --ara-chat-primary-foreground: #ffffff;
+  --ara-chat-secondary-foreground: #ffffff;
+  --ara-chat-radius: 0.5rem;
+}
+
+[data-theme="dark"] {
+  --ara-chat-bg: #1f2937;
+  --ara-chat-text: #f9fafb;
+  --ara-chat-border: #374151;
+  --ara-chat-muted: #374151;
+  --ara-chat-muted-foreground: #9ca3af;
+  --ara-chat-card: #1f2937;
+  --ara-chat-card-foreground: #f9fafb;
+}
+
+.ara-chat-container {
+  @apply flex flex-col h-full;
+}
+
+.ara-chat-message {
+  @apply text-sm text-foreground leading-relaxed;
+}
+
+.ara-chat-input {
+  @apply w-full px-4 py-2 border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary;
+}
+
